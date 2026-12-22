@@ -32,5 +32,7 @@ After the network implementation is released, place the dataset under the layout
 python train_CC.py
 python test_CC.py --pth_path /path/to/checkpoint.pth
 ```
+## Data Availability
+The code and experimental artifacts are available through the public AmbiCOD repository. The accompanying Google Drive links are provided for direct access and lack a DOI-backed persistent identifier.
 
 Please cite the accompanying paper if you use this code or the released predictions.
